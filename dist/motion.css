@@ -12,11 +12,12 @@ body.intro-active #stars{z-index:11;opacity:.65}
 .intro-overlay #skipIntro{z-index:2}.intro-progress{position:absolute;bottom:0;left:0;right:0;height:2px;background:#ffffff1a}.intro-progress span{display:block;height:100%;width:0;background:var(--accent)}.intro-overlay.playing .intro-progress span{animation:introProgress 6s linear both}.intro-overlay.done{display:none}
 .project-tech{font-size:10px!important;color:var(--accent)!important;letter-spacing:.12em}.social-links{display:flex;gap:30px;margin-top:40px;font-size:11px;letter-spacing:.12em}.social-links a{border-bottom:1px solid var(--line);padding-bottom:5px}.social-links a:hover{color:var(--accent);border-color:var(--accent)}
 .project-display{min-width:0}.project-art,.project-info{min-width:0}.project-info h3,.project-list button{overflow-wrap:anywhere}.project-list{grid-template-columns:repeat(3,minmax(0,1fr))}
+.service-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 @keyframes introSceneOne{0%{opacity:0;transform:translateY(50px) scale(.93);filter:blur(15px)}6%,22%{opacity:1;transform:none;filter:blur(0)}30%,100%{opacity:0;transform:translateY(-50px) scale(1.1);filter:blur(12px)}}
 @keyframes introSceneTwo{0%,28%{opacity:0;transform:translateY(55px) scale(.9);filter:blur(15px)}36%,52%{opacity:1;transform:none;filter:blur(0)}61%,100%{opacity:0;transform:translateY(-50px) scale(1.1);filter:blur(14px)}}
 @keyframes introSceneThree{0%,59%{opacity:0;transform:translateY(60px) scale(.85);filter:blur(20px)}69%,87%{opacity:1;transform:none;filter:blur(0)}100%{opacity:0;transform:scale(1.6);filter:blur(18px)}}
 @keyframes introPlanet{0%,25%{opacity:0;transform:translate(-50%,-50%) scale(.08)}38%{opacity:.4;transform:translate(-50%,-50%) scale(.5)}64%{opacity:1;transform:translate(-50%,-50%) scale(.9)}90%{opacity:1;transform:translate(-50%,-50%) scale(1.05)}100%{opacity:0;transform:translate(-50%,-50%) scale(2)}}
 @keyframes introCurtain{0%,90%{opacity:1;visibility:visible}100%{opacity:0;visibility:hidden}}@keyframes introProgress{to{width:100%}}
 @keyframes introStars{to{background-position:0 -110px,0 -170px,0 -80px,0 -220px,0 -140px,0 -250px,0 -120px}}
-@media(max-width:800px){.project-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:800px){.project-list{grid-template-columns:repeat(2,minmax(0,1fr))}.service-grid{grid-template-columns:1fr}}
 @media(max-width:480px){.intro-scene strong{font-size:20vw}.intro-scene-three strong{font-size:21vw}.intro-whisper{font-size:8px}.intro-overlay:before{width:110vw}.hero h1{font-size:15.5vw}.contact-link{font-size:6.4vw}.project-display{grid-template-columns:minmax(0,1fr)}.project-info h3{font-size:14vw}}
