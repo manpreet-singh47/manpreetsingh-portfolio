@@ -13,6 +13,7 @@ body.intro-active #stars{z-index:11;opacity:.65}
 .project-tech{font-size:10px!important;color:var(--accent)!important;letter-spacing:.12em}.social-links{display:flex;gap:30px;margin-top:40px;font-size:11px;letter-spacing:.12em}.social-links a{border-bottom:1px solid var(--line);padding-bottom:5px}.social-links a:hover{color:var(--accent);border-color:var(--accent)}
 .project-display{min-width:0}.project-art,.project-info{min-width:0}.project-info h3,.project-list button{overflow-wrap:anywhere}.project-list{grid-template-columns:repeat(3,minmax(0,1fr))}
 .service-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.intro-mobile-line{font-size:.76em;white-space:nowrap}
 @keyframes introSceneOne{0%{opacity:0;transform:translateY(50px) scale(.93);filter:blur(15px)}6%,22%{opacity:1;transform:none;filter:blur(0)}30%,100%{opacity:0;transform:translateY(-50px) scale(1.1);filter:blur(12px)}}
 @keyframes introSceneTwo{0%,28%{opacity:0;transform:translateY(55px) scale(.9);filter:blur(15px)}36%,52%{opacity:1;transform:none;filter:blur(0)}61%,100%{opacity:0;transform:translateY(-50px) scale(1.1);filter:blur(14px)}}
 @keyframes introSceneThree{0%,59%{opacity:0;transform:translateY(60px) scale(.85);filter:blur(20px)}69%,87%{opacity:1;transform:none;filter:blur(0)}100%{opacity:0;transform:scale(1.6);filter:blur(18px)}}
