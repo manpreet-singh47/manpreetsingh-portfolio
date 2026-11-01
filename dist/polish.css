@@ -9,6 +9,9 @@ body.light .frame-label{color:#e9e5df}
 .cursor-halo{position:fixed;left:0;top:0;width:34px;height:34px;border:1px solid var(--accent);border-radius:50%;pointer-events:none;z-index:90;opacity:0;transition:width .25s,height .25s,background .25s,opacity .2s;will-change:transform}
 .cursor-halo.engaged{width:56px;height:56px;background:color-mix(in srgb,var(--accent) 10%,transparent)}
 .cursor-halo.pressed{width:25px;height:25px;background:color-mix(in srgb,var(--accent) 25%,transparent)}
+.cursor-halo{width:12px;height:12px;border:0;background:var(--accent)}
+.cursor-halo.engaged{width:28px;height:28px;background:color-mix(in srgb,var(--accent) 38%,transparent)}
+.cursor-halo.pressed{width:8px;height:8px;background:var(--accent)}
 .accordion summary{transition:color .25s,padding .3s,background .3s}
 .accordion summary:hover{color:var(--accent);padding-left:12px;padding-right:12px;background:color-mix(in srgb,var(--accent) 4%,transparent)}
 .accordion summary b{transition:transform .3s,color .3s}
