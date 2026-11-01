@@ -66,4 +66,9 @@ body.motion-low .cursor-halo{display:none}
 .work .section-title{font-size:clamp(54px,5.5vw,80px);margin:20px 0}
 .project-display{min-height:310px}
 .project-art{min-height:310px}
+.project-cover{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.project-art:hover .project-cover{transform:scale(1.035)}
+.project-art:has(.project-cover) .project-shape{display:none}
+.project-art:has(.project-cover) .project-art-label{font-size:40px;color:#f3f0e9;opacity:.7;text-shadow:0 2px 10px #0009}
+.concept-label{position:absolute;right:16px;top:16px;color:#eee8de;background:#151515aa;padding:5px 8px;font-size:9px;letter-spacing:.12em;z-index:1}
 @media(max-width:800px){.work-heading{display:block}.work-heading p{margin:0 0 25px}.project-display{grid-template-columns:minmax(0,1fr)}.project-art{min-height:240px;max-height:300px}.project-info{min-height:0}.project-info h3{font-size:42px}.project-list{grid-template-columns:repeat(2,minmax(0,1fr))}.contact h2{font-size:19vw}.contact-link{font-size:6.4vw;gap:15px}}
