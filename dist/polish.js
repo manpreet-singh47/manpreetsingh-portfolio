@@ -21,7 +21,3 @@ document.querySelectorAll('.accordion details').forEach(details=>{
     animation.onfinish=()=>{details.open=!closing;animation=null};
   });
 });
-document.querySelectorAll('#projectList button,#prevProject,#nextProject').forEach(button=>button.addEventListener('click',()=>{
-  if(reducedMotion())return;
-  document.querySelector('.project-info').animate([{opacity:.3,transform:'translateY(10px)'},{opacity:1,transform:'translateY(0)'}],{duration:350,easing:'ease-out'});
-}));
