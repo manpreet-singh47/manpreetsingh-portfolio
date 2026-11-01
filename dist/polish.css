@@ -25,3 +25,30 @@ body.light .frame-label{color:#e9e5df}
 @media(pointer:coarse){.cursor-halo{display:none}}
 @media(prefers-reduced-motion:reduce){.cursor-halo{display:none}*,*:before,*:after{scroll-behavior:auto!important;transition-duration:.001ms!important;animation-duration:.001ms!important}}
 body.motion-low .cursor-halo{display:none}
+.work{padding:55px 0 60px}
+.work .section-title{font-size:clamp(64px,6.5vw,100px);margin:28px 0}
+.work-heading{align-items:center;gap:35px}
+.work-heading p{margin:20px 0;max-width:400px;font-size:12px}
+.project-display{min-height:350px;grid-template-columns:55% 45%}
+.project-info{padding:26px}
+.project-info h3{font-size:clamp(38px,4vw,64px);margin:25px 0 15px}
+.project-info p{font-size:12px;margin:8px 0}
+.project-controls{padding-top:20px}
+.project-controls button{width:44px;height:44px;font-size:22px}
+.project-art{min-height:350px}
+.project-shape{width:46%;border-width:28px}
+.project-list{grid-template-columns:repeat(5,minmax(0,1fr))}
+.project-list button{font-size:17px;padding:14px 10px}
+.contact{padding-top:55px;padding-bottom:65px;min-height:0}
+.contact-overline{margin-top:35px}
+.contact h2{font-size:clamp(95px,16vw,220px);margin:28px 0;line-height:.9}
+.contact h2 br{display:none}
+.contact h2 span{margin-left:.12em}
+.contact-link{margin-top:18px;font-size:clamp(24px,3vw,40px)}
+.contact .social-links{margin-top:28px}
+.section-kicker{display:none}
+.work{padding:35px 0 40px}
+.work .section-title{font-size:clamp(54px,5.5vw,80px);margin:20px 0}
+.project-display{min-height:310px}
+.project-art{min-height:310px}
+@media(max-width:800px){.work-heading{display:block}.work-heading p{margin:0 0 25px}.project-display{grid-template-columns:minmax(0,1fr)}.project-art{min-height:240px;max-height:300px}.project-info{min-height:0}.project-info h3{font-size:42px}.project-list{grid-template-columns:repeat(2,minmax(0,1fr))}.contact h2{font-size:19vw}.contact-link{font-size:6.4vw;gap:15px}}
