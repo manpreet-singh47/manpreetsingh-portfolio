@@ -28,6 +28,9 @@ body.light .frame-label{color:#e9e5df}
 @media(pointer:coarse){.cursor-halo{display:none}}
 @media(prefers-reduced-motion:reduce){.cursor-halo{display:none}*,*:before,*:after{scroll-behavior:auto!important;transition-duration:.001ms!important;animation-duration:.001ms!important}}
 body.motion-low .cursor-halo{display:none}
+.outline-text,.contact h2 span{transition:color .35s ease,-webkit-text-stroke-color .35s ease}
+.outline-text:hover,.contact h2 span:hover{color:var(--accent);-webkit-text-stroke-color:var(--accent)}
+.outline-text:active,.contact h2 span:active{color:var(--accent);-webkit-text-stroke-color:var(--accent)}
 .work{padding:55px 0 60px}
 .work .section-title{font-size:clamp(64px,6.5vw,100px);margin:28px 0}
 .work-heading{align-items:center;gap:35px}
