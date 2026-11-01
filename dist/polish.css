@@ -1,0 +1,27 @@
+body.light{--accent:#b43c22;--muted:#58534e;--line:#aaa198}
+.menu-panel{background:var(--bg)}
+.intro-active .site-header{color:#f3f0e9}.intro-active .site-header button{color:#f3f0e9}
+body.light .intro-tag{color:var(--fg)}
+body.light .segmented button{color:var(--fg)}
+body.light .segmented button.active{color:white}
+body.light .portrait-core{color:#f3f0e9}
+body.light .frame-label{color:#e9e5df}
+.cursor-halo{position:fixed;left:0;top:0;width:34px;height:34px;border:1px solid var(--accent);border-radius:50%;pointer-events:none;z-index:90;opacity:0;transition:width .25s,height .25s,background .25s,opacity .2s;will-change:transform}
+.cursor-halo.engaged{width:56px;height:56px;background:color-mix(in srgb,var(--accent) 10%,transparent)}
+.cursor-halo.pressed{width:25px;height:25px;background:color-mix(in srgb,var(--accent) 25%,transparent)}
+.accordion summary{transition:color .25s,padding .3s,background .3s}
+.accordion summary:hover{color:var(--accent);padding-left:12px;padding-right:12px;background:color-mix(in srgb,var(--accent) 4%,transparent)}
+.accordion summary b{transition:transform .3s,color .3s}
+.accordion details{overflow:hidden}
+.outlined-link span,.contact-link span{display:inline-block;transition:transform .25s}
+.outlined-link:hover span,.contact-link:hover span{transform:translate(3px,-3px)}
+.icon-button,.menu-toggle,.project-controls button{transition:transform .2s,color .2s,background .2s}
+.icon-button:hover{transform:rotate(35deg)}
+.project-controls button:active,.menu-toggle:active,.outlined-link:active{transform:scale(.95)}
+.project-art{transition:background .5s}
+.project-list button{transition:color .25s,background .25s,padding-left .25s}
+.project-list button:hover{color:var(--fg);background:color-mix(in srgb,var(--accent) 7%,transparent);padding-left:16px}
+.social-links a{transition:color .25s,border-color .25s,transform .25s}.social-links a:hover{transform:translateY(-3px)}
+@media(pointer:coarse){.cursor-halo{display:none}}
+@media(prefers-reduced-motion:reduce){.cursor-halo{display:none}*,*:before,*:after{scroll-behavior:auto!important;transition-duration:.001ms!important;animation-duration:.001ms!important}}
+body.motion-low .cursor-halo{display:none}
