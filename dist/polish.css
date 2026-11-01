@@ -53,6 +53,9 @@ body.motion-low .cursor-halo{display:none}
 .contact-link{margin-top:18px;font-size:clamp(24px,3vw,40px)}
 .contact .social-links{margin-top:28px}
 .section-kicker{display:none}
+.intro-overlay .intro-whisper{font-size:clamp(18px,2vw,28px);letter-spacing:.16em;margin-bottom:32px;color:#ffd1c2;font-weight:600}
+.intro-overlay.playing,.intro-overlay.playing:before,.intro-overlay.playing .intro-scene-one,.intro-overlay.playing .intro-scene-two,.intro-overlay.playing .intro-scene-three{animation-duration:10.2s}
+.intro-overlay.playing .intro-progress span{animation-duration:10.2s}
 .hero .intro-tag{font-size:15px;letter-spacing:.14em}
 .hero-sub{font-size:15px;letter-spacing:.1em;line-height:1.6;white-space:normal}
 .intro-copy .small-accent{font-size:16px;font-weight:600;letter-spacing:.12em}
