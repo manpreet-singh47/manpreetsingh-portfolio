@@ -47,6 +47,12 @@ body.motion-low .cursor-halo{display:none}
 .contact-link{margin-top:18px;font-size:clamp(24px,3vw,40px)}
 .contact .social-links{margin-top:28px}
 .section-kicker{display:none}
+.hero .intro-tag{font-size:15px;letter-spacing:.14em}
+.hero-sub{font-size:15px;letter-spacing:.1em;line-height:1.6;white-space:normal}
+.intro-copy .small-accent{font-size:16px;font-weight:600;letter-spacing:.12em}
+.social-links{font-size:15px;font-weight:500;gap:32px}
+.social-links a{padding:8px 0}
+@media(max-width:800px){.hero .intro-tag{font-size:13px}.hero-sub{font-size:12px;max-width:90%;letter-spacing:.06em}.intro-copy .small-accent{font-size:14px}.social-links{font-size:14px}}
 .work{padding:35px 0 40px}
 .work .section-title{font-size:clamp(54px,5.5vw,80px);margin:20px 0}
 .project-display{min-height:310px}
