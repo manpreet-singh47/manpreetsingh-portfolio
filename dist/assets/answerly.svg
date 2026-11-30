@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900">
+<defs><radialGradient id="g"><stop stop-color="#366c60"/><stop offset="1" stop-color="#07100e"/></radialGradient><linearGradient id="p" x2="1" y2="1"><stop stop-color="#2b3935"/><stop offset="1" stop-color="#101816"/></linearGradient></defs>
+<rect width="900" height="900" fill="#08110f"/><circle cx="450" cy="450" r="420" fill="url(#g)" opacity=".48"/>
+<g fill="none" stroke="#b5ead9" opacity=".13"><circle cx="450" cy="450" r="320"/><circle cx="450" cy="450" r="255"/><circle cx="450" cy="450" r="190"/></g>
+<rect x="280" y="106" width="340" height="688" rx="57" fill="#070c0b" stroke="#8cb6a9" stroke-opacity=".35" stroke-width="3"/><rect x="294" y="120" width="312" height="660" rx="47" fill="url(#p)"/><rect x="388" y="138" width="124" height="20" rx="10" fill="#070c0b"/>
+<text x="324" y="218" fill="#e9f4ef" font-family="sans-serif" font-size="25" font-weight="700">answerly.</text><text x="324" y="267" fill="#94a8a1" font-family="sans-serif" font-size="15" letter-spacing="2">INTERVIEW PRACTICE</text>
+<rect x="323" y="310" width="168" height="37" rx="18" fill="#273b34" stroke="#a8e4d1" stroke-opacity=".25"/><text x="341" y="334" fill="#c3ded3" font-family="sans-serif" font-size="15">Software engineering</text>
+<text x="324" y="409" fill="#edf5f1" font-family="sans-serif" font-size="26"><tspan x="324">Tell me about a time</tspan><tspan x="324" dy="37">you solved a difficult</tspan><tspan x="324" dy="37">problem.</tspan></text>
+<circle cx="450" cy="667" r="49" fill="#31463e" stroke="#b0decf" stroke-opacity=".5"/><rect x="440" y="643" width="20" height="34" rx="10" fill="none" stroke="#e4f4ec" stroke-width="3"/><path d="M430 663a20 20 0 0 0 40 0m-20 20v10m-10 0h20" fill="none" stroke="#e4f4ec" stroke-width="3" stroke-linecap="round"/>
+</svg>
