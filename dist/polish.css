@@ -120,3 +120,12 @@ html{scrollbar-gutter:stable}
 .gallery-grid-mobile{grid-template-columns:repeat(2,minmax(0,1fr))}.gallery-grid-mobile a{aspect-ratio:1.2;background:#151615;display:flex;align-items:center;justify-content:center;padding:clamp(16px,3vw,36px)}.gallery-grid-mobile img{width:auto;height:100%;max-width:100%;object-fit:contain;box-shadow:0 10px 35px #0006;border-radius:8px}@media(max-width:600px){.gallery-grid-mobile{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.gallery-grid-mobile a{aspect-ratio:.7;padding:10px}.gallery-grid-mobile figcaption{font-size:8px;letter-spacing:.08em}}
 
 .voice-demo{margin-top:30px;display:grid;grid-template-columns:1fr 1.35fr;gap:24px;align-items:center;background:#151a17;color:#f4f5f2;padding:clamp(22px,3vw,38px)}.voice-demo-copy>span{font-size:10px;letter-spacing:.14em;opacity:.6}.voice-demo h4{font-size:clamp(24px,3vw,40px);line-height:1.05;margin:18px 0 12px}.voice-demo p{font-size:14px;line-height:1.6;opacity:.8;max-width:30ch}.voice-demo small{display:block;font-size:11px;line-height:1.5;opacity:.6;margin-top:16px}.voice-demo video{display:block;width:100%;max-height:420px;background:#101412}@media(max-width:800px){.voice-demo{grid-template-columns:1fr}.voice-demo video{max-height:340px}}
+
+/* Keep the oversized hero headline inside the viewport at every breakpoint */
+.hero-content{width:min(1500px,90vw)}
+.hero h1{max-width:100%;font-size:clamp(64px,11vw,210px);white-space:normal;text-wrap:balance;line-height:.9}
+.hero h1 .line{max-width:100%}
+.accent-line{margin-left:clamp(0px,3vw,48px)}
+.hero-sub{flex-wrap:wrap;line-height:1.8}
+@media(max-width:800px){.hero-content{width:90vw}.hero h1{font-size:clamp(48px,11vw,88px)}.accent-line{margin-left:0}}
+@media(max-width:480px){.hero-content{width:88vw}.hero h1{font-size:clamp(40px,12vw,62px);line-height:.92}.intro-tag{font-size:9px}.hero-sub{font-size:8px;gap:9px}}
