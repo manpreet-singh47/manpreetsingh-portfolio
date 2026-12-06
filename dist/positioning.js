@@ -1,17 +1,17 @@
 // Career-positioning copy: emphasize full-stack and AI application engineering
 // without making claims about employers, dates, or unverified customer metrics.
-document.title = "Manpreet Singh — Full-Stack + AI Engineer";
+document.title = "Manpreet Singh — Full-Stack Software Engineer";
 const meta = document.querySelector('meta[name="description"]');
 if (meta) meta.content = "Manpreet Singh is a full-stack software engineer building web, mobile, and AI-powered applications.";
 
 const introTag = document.querySelector(".intro-tag");
-if (introTag) introTag.textContent = "FULL-STACK + AI APPLICATION ENGINEER";
+if (introTag) introTag.textContent = "FULL-STACK SOFTWARE ENGINEER";
 
 const heroLines = document.querySelectorAll(".hero h1 .line");
-if (heroLines[0]) heroLines[0].textContent = "PRODUCTS THAT";
-if (heroLines[1]) heroLines[1].innerHTML = "FEEL ALIVE<span class=\"period\">.</span>";
+if (heroLines[0]) heroLines[0].textContent = "BUILDING IDEAS";
+if (heroLines[1]) heroLines[1].textContent = "INTO REALITY";
 const heroSub = document.querySelector(".hero-sub");
-if (heroSub) heroSub.textContent = "MANPREET SINGH · WEB · MOBILE · AI SYSTEMS";
+if (heroSub) heroSub.textContent = "REACT.JS · REACT NATIVE · NODE.JS · AI APPLICATIONS";
 
 const portrait = document.querySelector(".about-portrait");
 if (portrait) portrait.alt = "Manpreet Singh, full-stack and AI application engineer";
@@ -42,5 +42,5 @@ const textWalker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT
 const visibleText = [];
 while (textWalker.nextNode()) visibleText.push(textWalker.currentNode);
 visibleText.forEach((node) => {
-  node.nodeValue = node.nodeValue.replaceAll(".", "");
+  node.nodeValue = node.nodeValue.replace(/([A-Za-z])\.(?=\s|$)/g, "$1");
 });
